@@ -5,6 +5,7 @@ Figma 시안(`장지혜 / UI Design`)을 구현한 분석 어시스턴트 웹 UI
 - 스택: React 18 + Vite 5 + TypeScript, CSS Modules + CSS 변수(디자인 토큰)
 - 화면: AI 홈, 검색, 검색 결과 없음, 채팅(그래프 제안) — 4개
 - 데이터: 목업(`src/data/mock.ts`). 실제 분석 엔진 API는 아직 연결되지 않음
+- 배포: https://jihye978911.github.io/chat-web/ — `main`에 푸시하면 GitHub Actions(`.github/workflows/deploy.yml`)가 빌드해 GitHub Pages에 자동 배포
 
 ## 실행
 
