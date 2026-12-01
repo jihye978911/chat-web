@@ -1,0 +1,61 @@
+.iconButton {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-full);
+  transition: background-color var(--motion-fast), color var(--motion-fast);
+}
+
+.small {
+  width: var(--size-control-small);
+  height: var(--size-control-small);
+}
+.medium {
+  width: var(--size-control-medium);
+  height: var(--size-control-medium);
+}
+
+.primary {
+  background: var(--surface-brand-primary);
+  color: var(--foreground-inverse-primary);
+}
+.primary:hover:not(:disabled) {
+  background: var(--surface-brand-hover);
+}
+.primary:active:not(:disabled) {
+  background: var(--surface-brand-pressed);
+}
+.primary:disabled {
+  background: var(--surface-neutral-disabled);
+}
+
+.secondary {
+  background: var(--surface-neutral-secondary);
+  color: var(--foreground-neutral-secondary);
+}
+.ghost {
+  background: transparent;
+  color: var(--foreground-neutral-secondary);
+}
+.secondary:hover:not(:disabled),
+.ghost:hover:not(:disabled) {
+  background: var(--surface-neutral-hover);
+}
+.secondary:active:not(:disabled),
+.ghost:active:not(:disabled) {
+  background: var(--surface-neutral-pressed);
+}
+
+.ghost.selected,
+.ghost.selected:hover {
+  background: var(--surface-brand-subtle);
+  color: var(--foreground-brand-primary);
+}
+
+.iconButton:disabled {
+  color: var(--foreground-neutral-disabled);
+  cursor: default;
+}

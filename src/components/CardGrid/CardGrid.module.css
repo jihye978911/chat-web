@@ -1,0 +1,18 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--spacing-10);
+  width: 100%;
+}
+
+@media (max-width: 720px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 승인(2026-12-01): 차트 카드는 Figma 폭 181px 미만으로 줄지 않도록 자동 열.
+   756px 콘텐츠에서 정확히 4열 × 181.5px */
+.grid.chart {
+  grid-template-columns: repeat(auto-fill, minmax(181px, 1fr));
+}

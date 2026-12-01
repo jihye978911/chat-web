@@ -1,0 +1,83 @@
+.box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--spacing-10);
+  width: 100%;
+  height: var(--size-input-height);
+  padding: var(--spacing-20) var(--spacing-20) var(--spacing-20) var(--spacing-25);
+  background: var(--surface-neutral-primary);
+  border: var(--stroke-border-default) solid var(--border-neutral-default);
+  border-radius: var(--radius-12);
+  transition: border-color var(--motion-fast);
+}
+.active {
+  border-color: var(--border-brand-primary);
+}
+.disabled {
+  background: var(--surface-neutral-secondary);
+}
+
+.topRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-10);
+  min-height: 0;
+  flex: 1;
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 5.5px 0 0;
+  border: 0;
+  outline: none;
+  resize: none;
+  background: transparent;
+  color: var(--foreground-neutral-primary);
+}
+/* 포커스는 박스 전체의 브랜드 보더로 표시 */
+.input:focus-visible {
+  outline: none;
+}
+.input::placeholder {
+  color: var(--foreground-neutral-secondary);
+}
+.input:disabled::placeholder {
+  color: var(--foreground-neutral-disabled);
+}
+
+.bottomRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-10);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-10);
+}
+
+.send {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-10);
+}
+
+.counter {
+  color: var(--foreground-neutral-tertiary);
+  white-space: nowrap;
+}
+.disabled .counter {
+  color: var(--foreground-neutral-disabled);
+}
+
+@media (max-width: 480px) {
+  .actions :global(button) {
+    padding: 0 var(--spacing-5);
+  }
+}

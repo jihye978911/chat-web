@@ -1,0 +1,46 @@
+/* User turn */
+.userTurn {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+.bubble {
+  max-width: min(560px, 85%);
+  padding: var(--spacing-10) var(--spacing-15);
+  background: var(--surface-neutral-primary);
+  border: var(--stroke-border-default) solid var(--border-neutral-default);
+  border-radius: var(--radius-12);
+  color: var(--foreground-neutral-primary);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* AI header */
+.aiHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-10);
+  white-space: nowrap;
+}
+.aiName {
+  color: var(--foreground-brand-primary);
+}
+.aiMeta {
+  color: var(--foreground-neutral-tertiary);
+}
+
+/* Thinking step */
+.thinking {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-10);
+}
+.thinking_done {
+  color: var(--foreground-neutral-secondary);
+}
+.thinking_active {
+  color: var(--foreground-neutral-primary);
+}
+.thinking_pending {
+  color: var(--foreground-neutral-disabled);
+}

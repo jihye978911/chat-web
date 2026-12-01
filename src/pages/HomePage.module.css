@@ -1,0 +1,50 @@
+.heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: var(--foreground-neutral-primary);
+}
+
+.line1 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-10);
+}
+
+/* Gradient/Accent: #a13d99 → #5b3fe8 */
+.accent {
+  background: linear-gradient(90deg, var(--gradient-accent-start), var(--gradient-accent-end));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Gradient/Brand: #1c1c1c → #241c52(50%) → #5b3fe8 */
+.brand {
+  background: linear-gradient(
+    90deg,
+    var(--gradient-brand-start),
+    var(--gradient-brand-mid) 50%,
+    var(--gradient-brand-end)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.subtext {
+  padding-top: var(--spacing-15);
+  color: var(--foreground-neutral-tertiary);
+}
+
+.prompts {
+  padding-top: var(--spacing-25);
+}
+
+.refresh {
+  padding-top: var(--spacing-20);
+}
+
+.input {
+  padding-top: var(--spacing-35);
+}

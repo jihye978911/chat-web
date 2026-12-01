@@ -1,0 +1,125 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-15);
+  min-width: 0;
+  padding: var(--spacing-15);
+  background: var(--surface-neutral-primary);
+  border: var(--stroke-border-default) solid var(--border-neutral-default);
+  border-radius: var(--radius-12);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.title {
+  margin: 0;
+  color: var(--foreground-neutral-primary);
+}
+.subtitle {
+  color: var(--foreground-neutral-tertiary);
+}
+
+.chart {
+  display: flex;
+  height: 110px;
+  overflow: hidden;
+}
+.chart[data-type='bar'] {
+  align-items: flex-end;
+  justify-content: space-between;
+}
+.chart[data-type='line'] {
+  flex-direction: column;
+  gap: var(--spacing-5);
+}
+.chart[data-type='pie'],
+.chart[data-type='donut'] {
+  align-items: center;
+  gap: var(--spacing-10);
+}
+
+/* Bar */
+.barCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-5);
+}
+.bar,
+.barHighlight {
+  display: block;
+  width: 14px;
+  border-radius: 3px 3px 0 0;
+  background: var(--surface-brand-subtle);
+}
+.barHighlight {
+  background: var(--foreground-brand-primary);
+}
+.axisLabel {
+  color: var(--foreground-neutral-tertiary);
+}
+
+/* Line — Figma Plot 149×87 고정 좌표 */
+.plot {
+  position: relative;
+  width: 149px;
+  height: 87px;
+  flex-shrink: 0;
+}
+.grid {
+  position: absolute;
+  left: 0;
+  width: 149px;
+  height: 1px;
+  background: var(--border-neutral-subtle);
+}
+.average {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: 133px;
+  height: 73px;
+}
+.line {
+  position: absolute;
+  left: 8px;
+  top: 8px;
+  width: 133px;
+  height: 63.5px;
+}
+.point {
+  position: absolute;
+}
+.axis {
+  display: flex;
+  justify-content: space-between;
+  width: 149px;
+  white-space: nowrap;
+}
+.axisValue {
+  color: var(--foreground-neutral-secondary);
+}
+
+/* Pie / Donut */
+.pie {
+  flex-shrink: 0;
+}
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--foreground-neutral-secondary);
+}
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-5);
+  white-space: nowrap;
+}

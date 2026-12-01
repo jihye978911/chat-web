@@ -1,0 +1,30 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="29" viewBox="0 0 60 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Theme Toggle">
+<mask id="path-1-inside-1_0_83" fill="white">
+<path d="M0 14C0 6.26801 6.26801 0 14 0H46C53.732 0 60 6.26801 60 14V14C60 21.732 53.732 28 46 28H14C6.26801 28 0 21.732 0 14V14Z"/>
+</mask>
+<path d="M0 14C0 6.26801 6.26801 0 14 0H46C53.732 0 60 6.26801 60 14V14C60 21.732 53.732 28 46 28H14C6.26801 28 0 21.732 0 14V14Z" fill="#6A6E72"/>
+<path d="M0 14M60 14M60 14M0 14M14 0V1H46V0V-1H14V0ZM60 14M46 28V27H14V28V29H46V28ZM0 14M14 28V27C6.8203 27 1 21.1797 1 14H0H-1C-1 22.2843 5.71573 29 14 29V28ZM60 14H59C59 21.1797 53.1797 27 46 27V28V29C54.2843 29 61 22.2843 61 14H60ZM46 0V1C53.1797 1 59 6.8203 59 14H60H61C61 5.71573 54.2843 -1 46 -1V0ZM14 0V-1C5.71573 -1 -1 5.71573 -1 14H0H1C1 6.8203 6.8203 1 14 1V0Z" fill="#C2CDDD" mask="url(#path-1-inside-1_0_83)"/>
+<g id="Icon" clip-path="url(#clip0_0_83)">
+<path id="Vector" d="M22 14C22 15.6569 20.6569 17 19 17C17.3431 17 16 15.6569 16 14C16 12.3431 17.3431 11 19 11C20.6569 11 22 12.3431 22 14Z" stroke-width="1.5" stroke="#F4F6F9"/>
+<path id="Vector_2" d="M19 7.6V8.9M19 19.1V20.4M14.5 9.5L15.4 10.4M22.6 17.6L23.5 18.5M12.6 14H13.9M24.1 14H25.4M14.5 18.5L15.4 17.6M22.6 10.4L23.5 9.5" stroke-width="1.5" stroke-linecap="round" stroke="#F4F6F9"/>
+</g>
+<g id="Knob" filter="url(#filter0_d_0_83)">
+<circle cx="43" cy="14" r="11" fill="white"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_83" x="29" y="1" width="28" height="28" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="1.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.22 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_83"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_83" result="shape"/>
+</filter>
+<clipPath id="clip0_0_83">
+<rect width="16" height="16" fill="white" transform="translate(11 6)"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,26 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="29" viewBox="0 0 60 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Theme Toggle">
+<mask id="path-1-inside-1_0_20" fill="white">
+<path d="M0 14C0 6.26801 6.26801 0 14 0H46C53.732 0 60 6.26801 60 14V14C60 21.732 53.732 28 46 28H14C6.26801 28 0 21.732 0 14V14Z"/>
+</mask>
+<path d="M0 14C0 6.26801 6.26801 0 14 0H46C53.732 0 60 6.26801 60 14V14C60 21.732 53.732 28 46 28H14C6.26801 28 0 21.732 0 14V14Z" fill="#343634"/>
+<path d="M0 14M60 14M60 14M0 14M14 0V1H46V0V-1H14V0ZM60 14M46 28V27H14V28V29H46V28ZM0 14M14 28V27C6.8203 27 1 21.1797 1 14H0H-1C-1 22.2843 5.71573 29 14 29V28ZM60 14H59C59 21.1797 53.1797 27 46 27V28V29C54.2843 29 61 22.2843 61 14H60ZM46 0V1C53.1797 1 59 6.8203 59 14H60H61C61 5.71573 54.2843 -1 46 -1V0ZM14 0V-1C5.71573 -1 -1 5.71573 -1 14H0H1C1 6.8203 6.8203 1 14 1V0Z" fill="#C2CDDD" mask="url(#path-1-inside-1_0_20)"/>
+<g id="Knob" filter="url(#filter0_d_0_20)">
+<circle cx="17" cy="14" r="11" fill="white"/>
+</g>
+<g id="Icon">
+<path id="Vector" d="M41 8C40.2043 8.79565 39.7574 9.87478 39.7574 11C39.7574 12.1252 40.2043 13.2044 41 14C41.7956 14.7956 42.8748 15.2426 44 15.2426C45.1252 15.2426 46.2043 14.7956 47 14C47 15.1867 46.6481 16.3467 45.9888 17.3334C45.3295 18.3201 44.3925 19.0892 43.2961 19.5433C42.1997 19.9974 40.9933 20.1162 39.8295 19.8847C38.6656 19.6532 37.5965 19.0818 36.7574 18.2426C35.9182 17.4035 35.3468 16.3344 35.1153 15.1705C34.8838 14.0067 35.0026 12.8003 35.4567 11.7039C35.9108 10.6075 36.6799 9.67047 37.6666 9.01118C38.6533 8.35189 39.8133 8 41 8Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#F4F6F9"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_20" x="3" y="1" width="28" height="28" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="1"/>
+<feGaussianBlur stdDeviation="1.5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.22 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_20"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_20" result="shape"/>
+</filter>
+</defs>
+</svg>

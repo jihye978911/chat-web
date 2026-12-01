@@ -1,0 +1,61 @@
+.bar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-10);
+  width: 100%;
+  height: 52px;
+  padding: 0 var(--spacing-10) 0 var(--spacing-20);
+  background: var(--surface-neutral-primary);
+  border: var(--stroke-border-default) solid var(--border-neutral-default);
+  border-radius: var(--radius-12);
+  transition: border-color var(--motion-fast);
+}
+.filled {
+  border-color: var(--border-brand-primary);
+}
+
+.searchIcon {
+  color: var(--foreground-neutral-secondary);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--foreground-neutral-primary);
+}
+/* 포커스는 바 전체의 브랜드 보더로 표시 */
+.input:focus-visible {
+  outline: none;
+}
+.input::placeholder {
+  color: var(--foreground-neutral-secondary);
+}
+.input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-10);
+}
+
+@media (max-width: 600px) {
+  .bar {
+    flex-wrap: wrap;
+    height: auto;
+    padding: var(--spacing-10) var(--spacing-10) var(--spacing-10) var(--spacing-20);
+  }
+  .input {
+    flex-basis: calc(100% - 30px);
+  }
+  .controls {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+}

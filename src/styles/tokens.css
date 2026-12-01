@@ -1,0 +1,141 @@
+/*
+ * Design tokens — Figma 변수(장지혜 / UI Design)를 1:1로 옮긴 값.
+ * 이름 규칙: Figma `Group/Role/Variant` → `--group-role-variant`
+ * Light 모드만 Figma에 정의되어 있음. Dark 값은 아래 [data-theme='dark'] 블록 참고(임시).
+ */
+:root,
+[data-theme='light'] {
+  /* Background / Surface */
+  --background-neutral-primary: #f4f6f9;
+  --surface-neutral-primary: #ffffff;
+  --surface-neutral-secondary: #f4f6f9;
+  --surface-neutral-hover: #ebeef3;
+  --surface-neutral-pressed: #dae3ef;
+  --surface-neutral-disabled: #eaeaea;
+  --surface-neutral-strong: #6a6e72;
+  --surface-neutral-strong-hover: #4d5151;
+  --surface-neutral-strong-pressed: #343634;
+  --surface-inverse-primary: #1c1c1c;
+  --surface-brand-primary: #5b3fe8;
+  --surface-brand-hover: #4d36c0;
+  --surface-brand-pressed: #3f2d99;
+  --surface-brand-subtle: #d6d8f5;
+
+  /* Foreground */
+  --foreground-neutral-primary: #1c1c1c;
+  --foreground-neutral-secondary: #6a6e72;
+  --foreground-neutral-tertiary: #a2a4a7;
+  --foreground-neutral-disabled: #b8bbbc;
+  --foreground-inverse-primary: #ffffff;
+  --foreground-inverse-secondary: #f4f6f9;
+  --foreground-brand-primary: #5b3fe8;
+  --foreground-success-primary: #2e7d51;
+
+  /* Border */
+  --border-neutral-subtle: #eaeaea;
+  --border-neutral-default: #dae3ef;
+  --border-neutral-strong: #c2cddd;
+  --border-brand-primary: #5b3fe8;
+
+  /* Gradient */
+  --gradient-accent-start: #a13d99;
+  --gradient-accent-end: #5b3fe8;
+  --gradient-brand-start: #1c1c1c;
+  --gradient-brand-mid: #241c52;
+  --gradient-brand-end: #5b3fe8;
+
+  /* Elevation/Raised: 0 1 3 0 #00000038 */
+  --elevation-raised: 0 1px 3px 0 #00000038;
+
+  color-scheme: light;
+}
+
+:root {
+  /* Spacing */
+  --spacing-5: 5px;
+  --spacing-10: 10px;
+  --spacing-15: 15px;
+  --spacing-20: 20px;
+  --spacing-25: 25px;
+  --spacing-35: 35px;
+
+  /* Radius */
+  --radius-12: 12px;
+  --radius-full: 9999px;
+
+  /* Stroke */
+  --stroke-border-default: 1px;
+
+  /* Size */
+  --size-sidebar-width: 76px;
+  --size-content-width: 756px;
+  --size-control-small: 28px;
+  --size-control-medium: 32px;
+  --size-card-height: 112px;
+  --size-input-height: 158px;
+  --size-icon-default: 14px;
+  --size-icon-large: 16px;
+  --size-indicator-default: 7px;
+  --size-logo-default: 34px;
+
+  /* Typography */
+  --font-family-base: 'Asta Sans', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+  /* Head/H1 */
+  --font-size-heading: 28px;
+  --line-height-heading: 28px;
+  --font-weight-heading: 700;
+  --letter-spacing-heading: 0;
+  /* Body/Body1 */
+  --font-size-body: 14px;
+  --line-height-body: 21px;
+  --font-weight-body: 400;
+  --letter-spacing-body: -0.28px;
+  /* Label/Label1 */
+  --font-size-label: 13px;
+  --line-height-label: 18.2px;
+  --font-weight-label: 400;
+  --letter-spacing-label: 0;
+  /* Caption/Caption1 */
+  --font-size-caption: 12px;
+  --line-height-caption: 18px;
+  --font-weight-caption: 500;
+  --letter-spacing-caption: 0;
+
+  /* Motion (Figma 미정의 — 임시 기본값) */
+  --motion-fast: 150ms ease;
+}
+
+/*
+ * ⚠ 임시(Provisional) Dark 테마.
+ * Figma에는 Theme Toggle(Mode=Dark) 컴포넌트만 있고 Dark 화면/변수 값이 없다.
+ * Dark 시안이 나오면 이 블록을 교체할 것.
+ */
+[data-theme='dark'] {
+  --background-neutral-primary: #121316;
+  --surface-neutral-primary: #1b1c20;
+  --surface-neutral-secondary: #25272c;
+  --surface-neutral-hover: #2e3137;
+  --surface-neutral-pressed: #383c44;
+  --surface-neutral-disabled: #2a2b2e;
+  --surface-inverse-primary: #1c1c1c;
+  --surface-brand-subtle: #2f2868;
+
+  --foreground-neutral-primary: #f4f6f9;
+  --foreground-neutral-secondary: #b8bbbc;
+  --foreground-neutral-tertiary: #8a8d91;
+  --foreground-neutral-disabled: #5c5f63;
+  --foreground-brand-primary: #8f7bff;
+  --foreground-success-primary: #4fb37b;
+
+  --border-neutral-subtle: #26282d;
+  --border-neutral-default: #33363d;
+  --border-neutral-strong: #4a4e57;
+
+  --gradient-brand-start: #f4f6f9;
+  --gradient-brand-mid: #c9c0ff;
+  --gradient-brand-end: #8f7bff;
+  --gradient-accent-start: #e07ad7;
+  --gradient-accent-end: #8f7bff;
+
+  color-scheme: dark;
+}

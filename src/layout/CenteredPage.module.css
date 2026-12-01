@@ -1,0 +1,33 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  /* 상하 대칭 패딩 → 콘텐츠+Disclaimer 블록이 정확히 세로 중앙 (Search: top 217 일치) */
+  padding: 70px var(--spacing-20);
+  /* offsetY×2 만큼 위 패딩을 늘리면 중앙이 offsetY 만큼 내려감 */
+  padding-top: calc(70px + var(--center-offset, 0px));
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: var(--size-content-width);
+}
+
+.disclaimer {
+  margin-top: 54px;
+}
+
+.disclaimerText {
+  color: var(--foreground-neutral-tertiary);
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .page {
+    min-height: calc(100vh - 56px);
+  }
+}

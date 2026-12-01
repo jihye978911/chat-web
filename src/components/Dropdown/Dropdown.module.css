@@ -1,0 +1,84 @@
+.root {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-5);
+  /* Figma: 폭 120 고정 (라벨이 길면 패딩 영역으로 넘침 — 시안과 동일) */
+  width: 120px;
+  height: var(--size-control-medium);
+  padding: 0 var(--spacing-10);
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--surface-neutral-secondary);
+  color: var(--foreground-neutral-secondary);
+  white-space: nowrap;
+  transition: background-color var(--motion-fast), color var(--motion-fast);
+}
+.trigger:hover:not(:disabled) {
+  background: var(--surface-neutral-hover);
+}
+.trigger:active:not(:disabled) {
+  background: var(--surface-neutral-pressed);
+}
+.trigger.open,
+.trigger.open:hover {
+  background: var(--surface-brand-subtle);
+  color: var(--foreground-brand-primary);
+}
+.trigger:disabled {
+  color: var(--foreground-neutral-disabled);
+  cursor: default;
+}
+
+.chevron {
+  transition: transform var(--motion-fast);
+}
+.open .chevron {
+  transform: rotate(180deg);
+}
+
+/* ⚠ 임시 디자인: 메뉴 시안 없음 */
+.menu {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + var(--spacing-5));
+  right: 0;
+  min-width: 100%;
+  margin: 0;
+  padding: var(--spacing-5);
+  list-style: none;
+  background: var(--surface-neutral-primary);
+  border: var(--stroke-border-default) solid var(--border-neutral-default);
+  border-radius: var(--radius-12);
+  box-shadow: var(--elevation-raised);
+}
+
+.menuUp {
+  top: auto;
+  bottom: calc(100% + var(--spacing-5));
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: var(--size-control-medium);
+  padding: 0 var(--spacing-10);
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--foreground-neutral-secondary);
+  text-align: left;
+  white-space: nowrap;
+}
+.option:hover {
+  background: var(--surface-neutral-hover);
+}
+.optionSelected {
+  color: var(--foreground-brand-primary);
+}

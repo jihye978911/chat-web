@@ -1,0 +1,16 @@
+.dot {
+  display: inline-block;
+  flex-shrink: 0;
+  width: var(--size-indicator-default);
+  height: var(--size-indicator-default);
+  border-radius: var(--radius-full);
+}
+.success {
+  background: var(--foreground-success-primary);
+}
+.brand {
+  background: var(--foreground-brand-primary);
+}
+.neutral {
+  background: var(--foreground-neutral-disabled);
+}
